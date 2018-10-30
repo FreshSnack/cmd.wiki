@@ -1,5 +1,5 @@
 Welcome to the cmd wiki!
-可执行命令```help>help.txt获取常用命令帮助
+可执行命令```help>help.txt```获取常用命令帮助
 ```cmd
 ASSOC          显示或修改文件扩展名关联。
 ATTRIB         显示或更改文件属性。
