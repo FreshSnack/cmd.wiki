@@ -17,8 +17,7 @@ CMD            打开另一个 Windows 命令解释程序窗口。
 COLOR          设置默认控制台前景和背景颜色。
 COMP           比较两个或两套文件的内容。
 COMPACT        显示或更改 NTFS 分区上文件的压缩。
-CONVERT        将 FAT 卷转换成 NTFS。您不能转换
-               当前驱动器。
+CONVERT        将 FAT 卷转换成 NTFS。您不能转换当前驱动器。
 COPY           将至少一个文件复制到另一个位置。
 DATE           显示或设置日期。
 DEL            删除至少一个文件。
@@ -39,13 +38,11 @@ FOR            为一套文件中的每个文件运行一个指定的命令。
 FORMAT         格式化磁盘，以便跟 Windows 使用。
 FSUTIL         显示或配置文件系统的属性。
 FTYPE          显示或修改用在文件扩展名关联的文件类型。
-GOTO           将 Windows 命令解释程序指向批处理程序
-               中某个带标签的行。
+GOTO           将 Windows 命令解释程序指向批处理程序中某个带标签的行。
 GPRESULT       显示机器或用户的组策略信息。
 GRAFTABL       启用 Windows 在图形模式显示扩展字符集。
 HELP           提供 Windows 命令的帮助信息。
-ICACLS         显示、修改、备份或还原文件和
- 目录的 ACL。
+ICACLS         显示、修改、备份或还原文件和目录的 ACL。
 IF             在批处理程序中执行有条件的处理过程。
 LABEL          创建、更改或删除磁盘的卷标。
 MD             创建一个目录。
